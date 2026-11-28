@@ -1,6 +1,6 @@
 {
   "name": "awesome-hacker-news",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "More awesome hacker news!",
   "main": "src/sources.js",
   "types": "src/sources.d.ts",
