@@ -24,3 +24,28 @@ README alone**: those changes will be overwritten the next time it is generated.
 To change the README's introductory text or formatting, edit
 [`src/generate-md.js`](src/generate-md.js) and run the same command rather than
 editing the generated file directly.
+
+## Publishing to npm
+
+To release, bump the version in `package.json` and merge the change to `main`.
+The **Publish to npm** workflow runs the release checks and publishes that exact
+version, skipping it if it is already on npm. To publish a pending version or
+retry a failed release, open the workflow in GitHub Actions and choose **Run
+workflow** on `main`. This uses the version currently on `main`.
+
+### One-time npm setup
+
+Once [`.github/workflows/publish.yml`](.github/workflows/publish.yml) is on the
+repository's default branch, an npm package maintainer must add a GitHub Actions
+trusted publisher in the `awesome-hacker-news` package settings on npm:
+
+- Organization or user: `phil-r`
+- Repository: `awesome-hacker-news`
+- Workflow filename: `publish.yml`
+- Environment: `npm-publish` (restricted to `main` in the repository's
+  GitHub environment settings)
+- Allowed actions: enable direct `npm publish`
+
+No npm token or GitHub Actions secret is needed. After saving the trusted
+publisher, run the workflow manually on `main` within two days to activate the
+connection and publish the pending version.
