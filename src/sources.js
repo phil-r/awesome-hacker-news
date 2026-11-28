@@ -4,6 +4,12 @@ module.exports = {
       name: 'Web',
       items: [
         {
+          name: 'Cylinder HN',
+          url: 'https://cylinder.doforce.dpdns.org/',
+          author: { name: 'lemonwandering', url: 'https://news.ycombinator.com/user?id=lemonwandering' },
+          source: { type: 'github', url: 'https://github.com/doforce/cylinder' }
+        },
+        {
           name: 'HN Companion',
           url: 'https://app.hncompanion.com/',
           author: { name: 'George and Ann', url: 'https://news.ycombinator.com/item?id=42532374' }
@@ -148,6 +154,11 @@ module.exports = {
     {
       name: 'Discovery and Analysis',
       items: [
+        {
+          name: 'HN Predictions',
+          url: 'https://hnpredictions.com/',
+          author: { name: 'mv4', url: 'https://news.ycombinator.com/user?id=mv4' }
+        },
         {
           name: 'HackerFriction',
           url: 'https://hackerfriction.org/',
@@ -634,6 +645,23 @@ module.exports = {
       name: 'Mobile App',
       items: [
         {
+          name: 'Harmonic',
+          url: 'https://play.google.com/store/apps/details?id=com.simon.harmonichackernews',
+          author: { name: 'Simon Halvdansson', url: 'https://github.com/SimonHalvdansson' },
+          source: { type: 'github', url: 'https://github.com/SimonHalvdansson/Harmonic-HN' }
+        },
+        {
+          name: 'Octal',
+          url: 'https://apps.apple.com/us/app/octal-for-hacker-news/id1308885491',
+          author: { name: 'Daniel Wu', url: 'https://github.com/dangwu' }
+        },
+        {
+          name: 'Glider',
+          url: 'https://f-droid.org/packages/nl.viter.glider/',
+          author: { name: 'Mosc', url: 'https://github.com/Mosc' },
+          source: { type: 'github', url: 'https://github.com/Mosc/Glider' }
+        },
+        {
           name: 'Kiosk',
           url: 'https://f-droid.org/en/packages/com.shapeshed.kiosk/',
           author: { name: 'George Ornbo', url: 'https://github.com/shapeshed' },
@@ -817,12 +845,6 @@ module.exports = {
           url: 'https://filterhn.com/',
           author: { name: 'gearsyfounder', url: 'https://news.ycombinator.com/user?id=gearsyfounder' },
           reason: 'HTTP and HTTPS connections reset; shutdown unconfirmed'
-        },
-        {
-          name: 'Cylinder HN',
-          url: 'https://cylinder.doforce.xyz/',
-          author: { name: 'lemonwandering', url: 'https://news.ycombinator.com/user?id=lemonwandering' },
-          reason: 'website returned HTTP 436; shutdown unconfirmed'
         },
         {
           name: 'HN Discovery',

@@ -48,6 +48,7 @@
 - [HN DOCS](https://hndocs.org/) by [lusob](https://news.ycombinator.com/user?id=lusob)
 - [HN Hall of Fame](https://www.orangecrumbs.com/hall/) by [oyster143](https://news.ycombinator.com/user?id=oyster143)
 - [HN Overlooked](https://pj4533.com/hn-overlooked/) by [PJ Gray](https://github.com/pj4533)
+- [HN Predictions](https://hnpredictions.com/) by [mv4](https://news.ycombinator.com/user?id=mv4)
 - [HN Timeline](https://www.adriankrebs.ch/hn-timeline) by [Adrian Krebs](https://www.adriankrebs.ch/)
 - [HN Work](https://hnwork.app/) by [scottilee](https://news.ycombinator.com/user?id=scottilee)
 - [Y Recombinator](https://yrecombinator.org/) by [nightjar](https://news.ycombinator.com/user?id=nightjar)
@@ -66,13 +67,16 @@
 ## Mobile App
 
 - [Ember](https://github.com/DatanoiseTV/ember-hackernews) by [Sylwester](https://github.com/DatanoiseTV)
+- [Glider](https://f-droid.org/packages/nl.viter.glider/) by [Mosc](https://github.com/Mosc)
 - [Hacker News by Emerge](https://github.com/EmergeTools/hackernews) by [Emerge Tools team](https://github.com/EmergeTools)
 - [HackerFlow](https://hackerflow.app/) by [alefalfa](https://news.ycombinator.com/user?id=alefalfa)
 - [HackerNewsWatch](https://github.com/wieslawsoltes/HackerNewsWatch) by [Wiesław Šoltés](https://github.com/wieslawsoltes)
 - [Hacki](https://github.com/Livinglist/Hacki) by [Jiaqi Feng](https://github.com/Livinglist)
 - [Hacko (formerly HackerNewt)](https://apps.apple.com/us/app/hacko-for-hacker-news/id6448201970) by [Andrii Sievrikov](https://github.com/devandsev)
+- [Harmonic](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews) by [Simon Halvdansson](https://github.com/SimonHalvdansson)
 - [Kiosk](https://f-droid.org/en/packages/com.shapeshed.kiosk/) by [George Ornbo](https://github.com/shapeshed)
 - [LevelUp for Hacker News](https://sudofish.com/leveluphn/) by [Hemant Chaudhary](https://news.ycombinator.com/user?id=hassleblad23)
+- [Octal](https://apps.apple.com/us/app/octal-for-hacker-news/id1308885491) by [Daniel Wu](https://github.com/dangwu)
 
 ## Mobile Web
 
@@ -129,6 +133,7 @@
 
 - [Better HN](https://bhn.pajecawav.dev) by [pajecawav](https://github.com/pajecawav)
 - [Brutalist Hacker News](https://brutalisthackernews.com) by [W. Kyle Graves](https://github.com/wkyleg)
+- [Cylinder HN](https://cylinder.doforce.dpdns.org/) by [lemonwandering](https://news.ycombinator.com/user?id=lemonwandering)
 - [Full Hacker News](http://www.fullhn.com/) by [Maurice Svay](https://github.com/mauricesvay)
 - [Glance](https://glance-brown-one.vercel.app/) by [musayann](https://github.com/musayann)
 - [Hacker Column](https://hn.orbitalchicken.com/) by [y1n0](https://news.ycombinator.com/user?id=y1n0)
