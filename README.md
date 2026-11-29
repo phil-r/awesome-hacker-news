@@ -74,6 +74,7 @@
 - [Hacki](https://github.com/Livinglist/Hacki) by [Jiaqi Feng](https://github.com/Livinglist)
 - [Hacko (formerly HackerNewt)](https://apps.apple.com/us/app/hacko-for-hacker-news/id6448201970) by [Andrii Sievrikov](https://github.com/devandsev)
 - [Harmonic](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews) by [Simon Halvdansson](https://github.com/SimonHalvdansson)
+- [hn2](https://github.com/ndom91/android-hn) by [Nico Domino](https://github.com/ndom91)
 - [Kiosk](https://f-droid.org/en/packages/com.shapeshed.kiosk/) by [George Ornbo](https://github.com/shapeshed)
 - [LevelUp for Hacker News](https://sudofish.com/leveluphn/) by [Hemant Chaudhary](https://news.ycombinator.com/user?id=hassleblad23)
 - [Octal](https://apps.apple.com/us/app/octal-for-hacker-news/id1308885491) by [Daniel Wu](https://github.com/dangwu)
