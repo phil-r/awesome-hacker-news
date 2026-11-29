@@ -25,6 +25,11 @@ To change the README's introductory text or formatting, edit
 [`src/generate-md.js`](src/generate-md.js) and run the same command rather than
 editing the generated file directly.
 
+### Browser extensions
+
+We only add browser extensions that are open source, have a substantial user
+base, and have positive reviews.
+
 ## Publishing to npm
 
 To release, bump the version in `package.json` and merge the change to `main`.
