@@ -708,6 +708,12 @@ module.exports = {
             url: 'https://github.com/Livinglist'
           }
         },
+        {
+          name: 'hn2',
+          url: 'https://github.com/ndom91/android-hn',
+          author: { name: 'Nico Domino', url: 'https://github.com/ndom91' },
+          source: { type: 'github', url: 'https://github.com/ndom91/android-hn' }
+        },
       ]
     },
   ],
