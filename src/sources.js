@@ -4,6 +4,11 @@ module.exports = {
       name: 'Web',
       items: [
         {
+          name: 'My HN (MHN)',
+          url: 'https://myhn.dev/',
+          author: { name: 'Stiven', url: 'https://stiven.me' }
+        },
+        {
           name: 'Cylinder HN',
           url: 'https://cylinder.doforce.dpdns.org/',
           author: { name: 'lemonwandering', url: 'https://news.ycombinator.com/user?id=lemonwandering' },
