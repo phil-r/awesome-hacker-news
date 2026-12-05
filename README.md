@@ -93,7 +93,6 @@
 - [HackerBlogs](https://hackerblogs.app/) by [Ian Hsiao](https://www.ianhsiao.me/)
 - [HackerBooks](https://hackerbooks.org/) by [roansh](https://news.ycombinator.com/user?id=roansh)
 - [HackerCast](https://hackercast.org/) by [rjcrystal](https://news.ycombinator.com/user?id=rjcrystal)
-- [HackerEverything](https://hackereverything.pages.dev/) by [mk93074](https://news.ycombinator.com/user?id=mk93074)
 - [HackerGames](https://architrixs.github.io/HackerGames/) by [Architrixs](https://github.com/Architrixs)
 - [HackerGit](https://hackergit.org/) by [Murtaza Yusuf](https://github.com/murtazayusuf)
 - [HackerTube](https://hackertube.org/) by [Andrej Karpathy](https://karpathy.ai/)
@@ -162,3 +161,4 @@
 ## 𝕏
 
 - [@hackernews](https://x.com/hackernews)
+- [@newsycombinator](https://x.com/newsycombinator)

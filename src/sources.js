@@ -302,11 +302,6 @@ module.exports = {
           name: 'hacker.living',
           url: 'https://hacker.living/',
           author: { name: 'grandimam', url: 'https://news.ycombinator.com/user?id=grandimam' }
-        },
-        {
-          name: 'HackerEverything',
-          url: 'https://hackereverything.pages.dev/',
-          author: { name: 'mk93074', url: 'https://news.ycombinator.com/user?id=mk93074' }
         }
       ]
     },
@@ -478,7 +473,8 @@ module.exports = {
     {
       name: '𝕏',
       items: [
-        { name: '@hackernews', url: 'https://x.com/hackernews' }
+        { name: '@hackernews', url: 'https://x.com/hackernews' },
+        { name: '@newsycombinator', url: 'https://x.com/newsycombinator' }
       ]
     },
     {
@@ -769,7 +765,6 @@ module.exports = {
     }, {
       name: '𝕏',
       items: [
-        { name: '@newsycombinator', url: 'https://x.com/newsycombinator', reason: 'no posts since Jun 23, 2023' },
         { name: '@JustShowHN', url: 'https://x.com/JustShowHN', reason: 'suspended' },
         { name: '@newsyc20', url: 'https://x.com/newsyc20', reason: 'suspended' },
         { name: '@newsyc50', url: 'https://x.com/newsyc50', reason: 'suspended' },
@@ -804,6 +799,13 @@ module.exports = {
     {
       name: 'Web',
       items: [
+        {
+          name: 'HackerEverything',
+          url: 'https://hackereverything.pages.dev/',
+          author: { name: 'mk93074', url: 'https://news.ycombinator.com/user?id=mk93074' },
+          source: { type: 'huggingface', url: 'https://huggingface.co/datasets/asdf93074/hackereverything' },
+          reason: 'hosted browser loads no results because its API times out (checked December 5, 2026)'
+        },
         {
           name: 'HN Hiring Mapped',
           url: 'http://gaganpreet.github.io/hn-hiring-mapped/src/web/',
