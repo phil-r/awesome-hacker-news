@@ -4,6 +4,11 @@ module.exports = {
       name: 'Web',
       items: [
         {
+          name: 'Horizontal News',
+          url: 'https://hzn.jero.zone/',
+          author: { name: 'jer0me', url: 'https://news.ycombinator.com/user?id=jer0me' }
+        },
+        {
           name: 'Cylinder HN',
           url: 'https://cylinder.doforce.dpdns.org/',
           author: { name: 'lemonwandering', url: 'https://news.ycombinator.com/user?id=lemonwandering' },
@@ -154,6 +159,30 @@ module.exports = {
     {
       name: 'Discovery and Analysis',
       items: [
+        {
+          name: 'HN Jobs Trends',
+          url: 'https://hnjobs.mathieularose.com/',
+          author: { name: 'Mathieu Larose', url: 'https://mathieularose.com/' },
+          source: { type: 'github', url: 'https://github.com/larose/hnjobs.mathieularose.com' }
+        },
+        {
+          name: 'Hacker Afterlife',
+          url: 'https://afterlife.peng.ly/',
+          author: { name: 'Peng', url: 'https://github.com/NotAFlightRisk' },
+          source: { type: 'github', url: 'https://github.com/NotAFlightRisk/afterlife' }
+        },
+        {
+          name: 'Hacker Book',
+          url: 'https://hackerbook.dosaygo.com/',
+          author: { name: 'Cris DOSAYGO', url: 'https://github.com/crisdosaygo' },
+          source: { type: 'github', url: 'https://github.com/DOSAYGO-STUDIO/HackerBook' }
+        },
+        {
+          name: 'HackerNewsRemovals',
+          url: 'https://github.com/vitoplantamura/HackerNewsRemovals',
+          author: { name: 'Vito Plantamura', url: 'https://github.com/vitoplantamura' },
+          source: { type: 'github', url: 'https://github.com/vitoplantamura/HackerNewsRemovals' }
+        },
         {
           name: 'HN Predictions',
           url: 'https://hnpredictions.com/',
@@ -308,6 +337,12 @@ module.exports = {
     {
       name: 'Utilities',
       items: [
+        {
+          name: 'Hack and Chat',
+          url: 'https://hackandchat.com/',
+          author: { name: 'Matt Johnson', url: 'https://github.com/engineeringstuff' },
+          source: { type: 'github', url: 'https://github.com/engineeringstuff/hackernewschat' }
+        },
         {
           name: 'mcp-hn',
           url: 'https://github.com/erithwik/mcp-hn',
@@ -528,8 +563,25 @@ module.exports = {
       ]
     },
     {
+      name: 'Audio',
+      items: [
+        {
+          name: 'Hacker News Highlights',
+          url: 'https://hacker-news-highlights.transistor.fm/',
+          author: { name: 'Elliot DeNolf', url: 'https://github.com/denolfe' },
+          source: { type: 'github', url: 'https://github.com/denolfe/hacker-news-highlights' }
+        }
+      ]
+    },
+    {
       name: 'Desktop',
       items: [
+        {
+          name: 'HNReaderApp',
+          url: 'https://github.com/mattrighetti/HNReaderApp',
+          author: { name: 'Mattia Righetti', url: 'https://github.com/mattrighetti' },
+          source: { type: 'github', url: 'https://github.com/mattrighetti/HNReaderApp' }
+        },
         {
           name: 'HN Station',
           url: 'https://github.com/rajeshkumarblr/hn_station',
@@ -640,6 +692,12 @@ module.exports = {
     {
       name: 'Mobile App',
       items: [
+        {
+          name: 'Materialistic Nouveau',
+          url: 'https://f-droid.org/packages/com.growse.android.io.github.hidroh.materialistic/',
+          author: { name: 'Andrew Rowson', url: 'https://github.com/growse' },
+          source: { type: 'github', url: 'https://github.com/growse/materialistic-nouveau' }
+        },
         {
           name: 'Harmonic',
           url: 'https://play.google.com/store/apps/details?id=com.simon.harmonichackernews',

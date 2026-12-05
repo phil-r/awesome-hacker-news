@@ -6,6 +6,10 @@
 
 ---
 
+## Audio
+
+- [Hacker News Highlights](https://hacker-news-highlights.transistor.fm/) by [Elliot DeNolf](https://github.com/denolfe)
+
 ## Bluesky
 
 - [@newsyc1000](https://bsky.app/profile/newsyc1000.bsky.social) by [Oiva Eskola](https://oivaeskola.fi/)
@@ -36,17 +40,22 @@
 - [HN Reader](https://github.com/haojiang99/hacker_news_reader) by [coolwulf](https://news.ycombinator.com/user?id=coolwulf)
 - [HN Station](https://github.com/rajeshkumarblr/hn_station) by [rajeshkumarblr](https://github.com/rajeshkumarblr)
 - [HNClient](https://florian.github.io/HNClient) by [Florian Hartmann](https://github.com/florian)
+- [HNReaderApp](https://github.com/mattrighetti/HNReaderApp) by [Mattia Righetti](https://github.com/mattrighetti)
 
 ## Discovery and Analysis
 
+- [Hacker Afterlife](https://afterlife.peng.ly/) by [Peng](https://github.com/NotAFlightRisk)
 - [Hacker Again](https://hackeragain.com/) by [yewenjie](https://news.ycombinator.com/user?id=yewenjie)
 - [Hacker Atlas](https://hackeratlas.com/) by [Andrea Ritossa](https://github.com/andrearitossa)
+- [Hacker Book](https://hackerbook.dosaygo.com/) by [Cris DOSAYGO](https://github.com/crisdosaygo)
 - [Hacker News Trends](https://hackernewstrends.com/) by [ytkimirti](https://news.ycombinator.com/user?id=ytkimirti)
 - [HackerFriction](https://hackerfriction.org/) by [capex](https://news.ycombinator.com/user?id=capex)
+- [HackerNewsRemovals](https://github.com/vitoplantamura/HackerNewsRemovals) by [Vito Plantamura](https://github.com/vitoplantamura)
 - [HN Analytics](https://hackernews-analytics.jerrysniffs.online/) by [freakynit](https://github.com/freakynit)
 - [HN Atlas](https://hn-atlas.bensontech.dev/) by [informal007](https://news.ycombinator.com/user?id=informal007)
 - [HN DOCS](https://hndocs.org/) by [lusob](https://news.ycombinator.com/user?id=lusob)
 - [HN Hall of Fame](https://www.orangecrumbs.com/hall/) by [oyster143](https://news.ycombinator.com/user?id=oyster143)
+- [HN Jobs Trends](https://hnjobs.mathieularose.com/) by [Mathieu Larose](https://mathieularose.com/)
 - [HN Overlooked](https://pj4533.com/hn-overlooked/) by [PJ Gray](https://github.com/pj4533)
 - [HN Predictions](https://hnpredictions.com/) by [mv4](https://news.ycombinator.com/user?id=mv4)
 - [HN Timeline](https://www.adriankrebs.ch/hn-timeline) by [Adrian Krebs](https://www.adriankrebs.ch/)
@@ -77,6 +86,7 @@
 - [hn2](https://github.com/ndom91/android-hn) by [Nico Domino](https://github.com/ndom91)
 - [Kiosk](https://f-droid.org/en/packages/com.shapeshed.kiosk/) by [George Ornbo](https://github.com/shapeshed)
 - [LevelUp for Hacker News](https://sudofish.com/leveluphn/) by [Hemant Chaudhary](https://news.ycombinator.com/user?id=hassleblad23)
+- [Materialistic Nouveau](https://f-droid.org/packages/com.growse.android.io.github.hidroh.materialistic/) by [Andrew Rowson](https://github.com/growse)
 - [Octal](https://apps.apple.com/us/app/octal-for-hacker-news/id1308885491) by [Daniel Wu](https://github.com/dangwu)
 
 ## Mobile Web
@@ -121,6 +131,7 @@
 
 ## Utilities
 
+- [Hack and Chat](https://hackandchat.com/) by [Matt Johnson](https://github.com/engineeringstuff)
 - [Hacker News Highlighter](https://github.com/bachmitre/hacker-news-highlighter) by [bachmitre](https://github.com/bachmitre)
 - [HN User Info](https://github.com/ConsoleScript/hnuser) by [ConsoleScript](https://github.com/ConsoleScript)
 - [HNRelevant](https://github.com/imdj/HNRelevant) by [Imad Aldij](https://github.com/imdj)
@@ -149,6 +160,7 @@
 - [HN Watercooler](https://onetake-ai.github.io/hackernews-watercooler/) by [Sébastien Night](https://news.ycombinator.com/user?id=sebastiennight)
 - [HN.watch](https://hn.watch/) by [Per Borgen and the Scrimba team](https://news.ycombinator.com/user?id=mrborgen)
 - [hnhiring.com](http://hnhiring.com/) by [Jordi Noguera](https://github.com/jordinl)
+- [Horizontal News](https://hzn.jero.zone/) by [jer0me](https://news.ycombinator.com/user?id=jer0me)
 - [How Hacker News looked when you joined](http://bemmu.github.io/hncakeday/) by [Bemmu Sepponen](https://github.com/bemmu)
 - [Official Website](https://news.ycombinator.com)
 - [Qiaomu HN Reader](https://hn.qiaomu.ai/) by [Qiaomu](https://github.com/joeseesun)
