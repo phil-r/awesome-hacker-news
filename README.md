@@ -9,6 +9,7 @@
 ## Audio
 
 - [Hacker News Highlights](https://hacker-news-highlights.transistor.fm/) by [Elliot DeNolf](https://github.com/denolfe)
+- [RobotPaper’s daily HN podcast](https://podcasts.robotpaper.ai/hn/) by [Roy Osherove](https://osherove.com/)
 
 ## Bluesky
 
@@ -23,6 +24,7 @@
 
 - [circumflex](https://github.com/bensadeh/circumflex) by [bensadeh](https://github.com/bensadeh)
 - [go-hn](https://gitlab.com/shank-utils/go-hn) by [Shashank Sharma](https://gitlab.com/u/shank)
+- [Hacker News TUI](https://github.com/danfry1/hacker-news-tui) by [Daniel Fry](https://github.com/danfry1)
 - [hackernews-TUI](https://github.com/aome510/hackernews-TUI) by [aome510](https://github.com/aome510)
 - [haxor-news](https://github.com/donnemartin/haxor-news) by [Donne Martin](https://github.com/donnemartin)
 - [hn-cli](https://github.com/heartleo/hn-cli) by [heartleo](https://github.com/heartleo)
@@ -44,6 +46,7 @@
 
 ## Discovery and Analysis
 
+- [Days Since AI / HNStats](https://hnstats.com/) by [beekthos](https://news.ycombinator.com/user?id=beekthos)
 - [Hacker Afterlife](https://afterlife.peng.ly/) by [Peng](https://github.com/NotAFlightRisk)
 - [Hacker Again](https://hackeragain.com/) by [yewenjie](https://news.ycombinator.com/user?id=yewenjie)
 - [Hacker Atlas](https://hackeratlas.com/) by [Andrea Ritossa](https://github.com/andrearitossa)
@@ -58,6 +61,7 @@
 - [HN Jobs Trends](https://hnjobs.mathieularose.com/) by [Mathieu Larose](https://mathieularose.com/)
 - [HN Overlooked](https://pj4533.com/hn-overlooked/) by [PJ Gray](https://github.com/pj4533)
 - [HN Predictions](https://hnpredictions.com/) by [mv4](https://news.ycombinator.com/user?id=mv4)
+- [HN Search](https://hn.fiodorov.es/) by [afiodorov](https://github.com/afiodorov)
 - [HN Timeline](https://www.adriankrebs.ch/hn-timeline) by [Adrian Krebs](https://www.adriankrebs.ch/)
 - [HN Work](https://hnwork.app/) by [scottilee](https://news.ycombinator.com/user?id=scottilee)
 - [Y Recombinator](https://yrecombinator.org/) by [nightjar](https://news.ycombinator.com/user?id=nightjar)
@@ -82,6 +86,7 @@
 - [HackerNewsWatch](https://github.com/wieslawsoltes/HackerNewsWatch) by [Wiesław Šoltés](https://github.com/wieslawsoltes)
 - [Hacki](https://github.com/Livinglist/Hacki) by [Jiaqi Feng](https://github.com/Livinglist)
 - [Hacko (formerly HackerNewt)](https://apps.apple.com/us/app/hacko-for-hacker-news/id6448201970) by [Andrii Sievrikov](https://github.com/devandsev)
+- [Haiker](https://haiker.app/en) by [Randy Lu](https://github.com/djyde)
 - [Harmonic](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews) by [Simon Halvdansson](https://github.com/SimonHalvdansson)
 - [hn2](https://github.com/ndom91/android-hn) by [Nico Domino](https://github.com/ndom91)
 - [Kiosk](https://f-droid.org/en/packages/com.shapeshed.kiosk/) by [George Ornbo](https://github.com/shapeshed)
@@ -104,7 +109,6 @@
 - [HackerBooks](https://hackerbooks.org/) by [roansh](https://news.ycombinator.com/user?id=roansh)
 - [HackerCast](https://hackercast.org/) by [rjcrystal](https://news.ycombinator.com/user?id=rjcrystal)
 - [HackerGames](https://architrixs.github.io/HackerGames/) by [Architrixs](https://github.com/Architrixs)
-- [HackerGit](https://hackergit.org/) by [Murtaza Yusuf](https://github.com/murtazayusuf)
 - [HackerTube](https://hackertube.org/) by [Andrej Karpathy](https://karpathy.ai/)
 - [HackerTube for Android TV](https://hackertube.tv/) by [Ephraim Duncan](https://github.com/ephraimduncan)
 - [HackerTube for Apple TV](https://github.com/Jnaina/hackertube-tvos) by [Jnaina](https://github.com/Jnaina)

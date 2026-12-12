@@ -165,6 +165,17 @@ module.exports = {
       name: 'Discovery and Analysis',
       items: [
         {
+          name: 'Days Since AI / HNStats',
+          url: 'https://hnstats.com/',
+          author: { name: 'beekthos', url: 'https://news.ycombinator.com/user?id=beekthos' }
+        },
+        {
+          name: 'HN Search',
+          url: 'https://hn.fiodorov.es/',
+          author: { name: 'afiodorov', url: 'https://github.com/afiodorov' },
+          source: { type: 'github', url: 'https://github.com/afiodorov/hn-search' }
+        },
+        {
           name: 'HN Jobs Trends',
           url: 'https://hnjobs.mathieularose.com/',
           author: { name: 'Mathieu Larose', url: 'https://mathieularose.com/' },
@@ -302,12 +313,6 @@ module.exports = {
           name: 'HackerGames',
           url: 'https://architrixs.github.io/HackerGames/',
           author: { name: 'Architrixs', url: 'https://github.com/Architrixs' }
-        },
-        {
-          name: 'HackerGit',
-          url: 'https://hackergit.org/',
-          author: { name: 'Murtaza Yusuf', url: 'https://github.com/murtazayusuf' },
-          source: { type: 'github', url: 'https://github.com/murtazayusuf/hackergit' }
         },
         {
           name: 'WikiHack',
@@ -571,6 +576,11 @@ module.exports = {
       name: 'Audio',
       items: [
         {
+          name: 'RobotPaper’s daily HN podcast',
+          url: 'https://podcasts.robotpaper.ai/hn/',
+          author: { name: 'Roy Osherove', url: 'https://osherove.com/' }
+        },
+        {
           name: 'Hacker News Highlights',
           url: 'https://hacker-news-highlights.transistor.fm/',
           author: { name: 'Elliot DeNolf', url: 'https://github.com/denolfe' },
@@ -623,6 +633,12 @@ module.exports = {
     {
       name: 'Command Line',
       items: [
+        {
+          name: 'Hacker News TUI',
+          url: 'https://github.com/danfry1/hacker-news-tui',
+          author: { name: 'Daniel Fry', url: 'https://github.com/danfry1' },
+          source: { type: 'github', url: 'https://github.com/danfry1/hacker-news-tui' }
+        },
         {
           name: 'hn-cli (kaushalvivek)',
           url: 'https://github.com/kaushalvivek/hn-cli',
@@ -697,6 +713,11 @@ module.exports = {
     {
       name: 'Mobile App',
       items: [
+        {
+          name: 'Haiker',
+          url: 'https://haiker.app/en',
+          author: { name: 'Randy Lu', url: 'https://github.com/djyde' }
+        },
         {
           name: 'Materialistic Nouveau',
           url: 'https://f-droid.org/packages/com.growse.android.io.github.hidroh.materialistic/',
@@ -862,6 +883,13 @@ module.exports = {
     {
       name: 'Web',
       items: [
+        {
+          name: 'HackerGit',
+          url: 'https://hackergit.org/',
+          author: { name: 'Murtaza Yusuf', url: 'https://github.com/murtazayusuf' },
+          source: { type: 'github', url: 'https://github.com/murtazayusuf/hackergit' },
+          reason: 'hosted site repeatedly returned Cloudflare 522 or timed out (checked December 12, 2026)'
+        },
         {
           name: 'HackerEverything',
           url: 'https://hackereverything.pages.dev/',
