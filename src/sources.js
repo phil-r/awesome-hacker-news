@@ -4,6 +4,12 @@ module.exports = {
       name: 'Web',
       items: [
         {
+          name: 'Meet.hn',
+          url: 'https://meet.hn/',
+          author: { name: 'Boris Ghidaglia', url: 'https://github.com/borisghidaglia' },
+          source: { type: 'github', url: 'https://github.com/borisghidaglia/meet-hn' }
+        },
+        {
           name: 'Horizontal News',
           url: 'https://hzn.jero.zone/',
           author: { name: 'jer0me', url: 'https://news.ycombinator.com/user?id=jer0me' }
@@ -315,6 +321,12 @@ module.exports = {
           author: { name: 'Architrixs', url: 'https://github.com/Architrixs' }
         },
         {
+          name: 'HackerGit',
+          url: 'https://hackergit.org/',
+          author: { name: 'Murtaza Yusuf', url: 'https://github.com/murtazayusuf' },
+          source: { type: 'github', url: 'https://github.com/murtazayusuf/hackergit' }
+        },
+        {
           name: 'WikiHack',
           url: 'https://wikihack.netlify.app/',
           author: { name: 'aizk', url: 'https://news.ycombinator.com/user?id=aizk' }
@@ -347,6 +359,12 @@ module.exports = {
     {
       name: 'Utilities',
       items: [
+        {
+          name: 'Orange Juice',
+          url: 'https://oj-hn.com/',
+          author: { name: 'Orange Juice team', url: 'https://github.com/OrangeJuiceExtension' },
+          source: { type: 'github', url: 'https://github.com/OrangeJuiceExtension/OrangeJuice' }
+        },
         {
           name: 'Hack and Chat',
           url: 'https://hackandchat.com/',
@@ -463,14 +481,6 @@ module.exports = {
           url: 'https://t.me/hackernewslive',
         },
         {
-          name: '@best_hacker_news',
-          url: 'https://t.me/best_hacker_news',
-          author: {
-            name: 'Shubham Chaudhary',
-            url: 'https://github.com/ylogx'
-          }
-        },
-        {
           name: '@hn_custom_feed_bot',
           url: 'https://t.me/hn_custom_feed_bot',
           author: {
@@ -575,6 +585,11 @@ module.exports = {
     {
       name: 'Audio',
       items: [
+        {
+          name: 'HN Update',
+          url: 'https://hnup.date/',
+          author: { name: 'yunusabd', url: 'https://news.ycombinator.com/user?id=yunusabd' }
+        },
         {
           name: 'RobotPaper’s daily HN podcast',
           url: 'https://podcasts.robotpaper.ai/hn/',
@@ -866,30 +881,21 @@ module.exports = {
           url: 'https://hackernews.bot/telegram/',
           author: { name: 'jayantsinghxyz', url: 'https://news.ycombinator.com/user?id=jayantsinghxyz' },
           reason: 'project website DNS failure; bot status unverified'
-        }
-      ]
-    },
-    {
-      name: 'Audio',
-      items: [
+        },
         {
-          name: 'HN Update',
-          url: 'https://hnup.date/',
-          author: { name: 'yunusabd', url: 'https://news.ycombinator.com/user?id=yunusabd' },
-          reason: 'hourly feed last updated October 10, 2026 (checked October 31, 2026)'
+          name: '@best_hacker_news',
+          url: 'https://t.me/best_hacker_news',
+          author: {
+            name: 'Shubham Chaudhary',
+            url: 'https://github.com/ylogx'
+          },
+          reason: 'no posts since December 8, 2026 (checked December 19, 2026)'
         }
       ]
     },
     {
       name: 'Web',
       items: [
-        {
-          name: 'HackerGit',
-          url: 'https://hackergit.org/',
-          author: { name: 'Murtaza Yusuf', url: 'https://github.com/murtazayusuf' },
-          source: { type: 'github', url: 'https://github.com/murtazayusuf/hackergit' },
-          reason: 'hosted site repeatedly returned Cloudflare 522 or timed out (checked December 12, 2026)'
-        },
         {
           name: 'HackerEverything',
           url: 'https://hackereverything.pages.dev/',

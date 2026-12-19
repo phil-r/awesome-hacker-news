@@ -9,6 +9,7 @@
 ## Audio
 
 - [Hacker News Highlights](https://hacker-news-highlights.transistor.fm/) by [Elliot DeNolf](https://github.com/denolfe)
+- [HN Update](https://hnup.date/) by [yunusabd](https://news.ycombinator.com/user?id=yunusabd)
 - [RobotPaper’s daily HN podcast](https://podcasts.robotpaper.ai/hn/) by [Roy Osherove](https://osherove.com/)
 
 ## Bluesky
@@ -109,6 +110,7 @@
 - [HackerBooks](https://hackerbooks.org/) by [roansh](https://news.ycombinator.com/user?id=roansh)
 - [HackerCast](https://hackercast.org/) by [rjcrystal](https://news.ycombinator.com/user?id=rjcrystal)
 - [HackerGames](https://architrixs.github.io/HackerGames/) by [Architrixs](https://github.com/Architrixs)
+- [HackerGit](https://hackergit.org/) by [Murtaza Yusuf](https://github.com/murtazayusuf)
 - [HackerTube](https://hackertube.org/) by [Andrej Karpathy](https://karpathy.ai/)
 - [HackerTube for Android TV](https://hackertube.tv/) by [Ephraim Duncan](https://github.com/ephraimduncan)
 - [HackerTube for Apple TV](https://github.com/Jnaina/hackertube-tvos) by [Jnaina](https://github.com/Jnaina)
@@ -125,7 +127,6 @@
 
 ## Telegram
 
-- [@best_hacker_news](https://t.me/best_hacker_news) by [Shubham Chaudhary](https://github.com/ylogx)
 - [@hacker_news_feed](https://t.me/hacker_news_feed) by [Phil Rukin](https://github.com/phil-r)
 - [@hackernewslive](https://t.me/hackernewslive)
 - [@hn_best_comments](https://t.me/hn_best_comments)
@@ -143,6 +144,7 @@
 - [Humble-HN](https://github.com/alexmolas/humble-hn) by [Alex Molas](https://github.com/alexmolas)
 - [Kindle Digest](https://github.com/dnldsht/kindle-digest) by [Donald Shtjefni](https://github.com/dnldsht)
 - [mcp-hn](https://github.com/erithwik/mcp-hn) by [erithwik](https://github.com/erithwik)
+- [Orange Juice](https://oj-hn.com/) by [Orange Juice team](https://github.com/OrangeJuiceExtension)
 
 ## Web
 
@@ -166,6 +168,7 @@
 - [hnhiring.com](http://hnhiring.com/) by [Jordi Noguera](https://github.com/jordinl)
 - [Horizontal News](https://hzn.jero.zone/) by [jer0me](https://news.ycombinator.com/user?id=jer0me)
 - [How Hacker News looked when you joined](http://bemmu.github.io/hncakeday/) by [Bemmu Sepponen](https://github.com/bemmu)
+- [Meet.hn](https://meet.hn/) by [Boris Ghidaglia](https://github.com/borisghidaglia)
 - [My HN (MHN)](https://myhn.dev/) by [Stiven](https://stiven.me)
 - [Official Website](https://news.ycombinator.com)
 - [Qiaomu HN Reader](https://hn.qiaomu.ai/) by [Qiaomu](https://github.com/joeseesun)
