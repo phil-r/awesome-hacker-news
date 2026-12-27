@@ -171,6 +171,12 @@ module.exports = {
       name: 'Discovery and Analysis',
       items: [
         {
+          name: 'Hindsight',
+          url: 'https://abixb.github.io/hindsight/',
+          author: { name: 'Abi', url: 'https://github.com/abixb' },
+          source: { type: 'github', url: 'https://github.com/abixb/hindsight' }
+        },
+        {
           name: 'Days Since AI / HNStats',
           url: 'https://hnstats.com/',
           author: { name: 'beekthos', url: 'https://news.ycombinator.com/user?id=beekthos' }
@@ -280,6 +286,12 @@ module.exports = {
     {
       name: 'Recommended on HN',
       items: [
+        {
+          name: 'HackerBuys',
+          url: 'https://hn.shellbear.me/',
+          author: { name: 'shellbear', url: 'https://github.com/shellbear' },
+          source: { type: 'github', url: 'https://github.com/shellbear/hackerbuys' }
+        },
         {
           name: 'HackerBlogs',
           url: 'https://hackerblogs.app/',
@@ -634,14 +646,6 @@ module.exports = {
           url: 'https://github.com/IronsideXXVI/Hacker-News',
           author: { name: 'Dylan Ironside', url: 'https://github.com/IronsideXXVI' },
           source: { type: 'github', url: 'https://github.com/IronsideXXVI/Hacker-News' }
-        },
-        {
-          name: 'HNClient',
-          url: 'https://florian.github.io/HNClient',
-          author: {
-            name: 'Florian Hartmann',
-            url: 'https://github.com/florian'
-          }
         }
       ]
     },
@@ -729,6 +733,11 @@ module.exports = {
       name: 'Mobile App',
       items: [
         {
+          name: 'HACK',
+          url: 'https://apps.apple.com/us/app/hacker-news-hn-reader-hack/id1464477788',
+          author: { name: 'Pranoy Chowdhury', url: 'https://apps.apple.com/us/developer/pranoy-chowdhury/id952263202' }
+        },
+        {
           name: 'Haiker',
           url: 'https://haiker.app/en',
           author: { name: 'Randy Lu', url: 'https://github.com/djyde' }
@@ -813,6 +822,20 @@ module.exports = {
     },
   ],
   graveyard: [
+    {
+      name: 'Desktop',
+      items: [
+        {
+          name: 'HNClient',
+          url: 'https://florian.github.io/HNClient/',
+          author: {
+            name: 'Florian Hartmann',
+            url: 'https://github.com/florian'
+          },
+          reason: 'https://github.com/florian/HNClient/issues/4'
+        }
+      ]
+    },
     {
       name: 'Mobile App',
       items: [

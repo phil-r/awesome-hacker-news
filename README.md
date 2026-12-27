@@ -42,7 +42,6 @@
 - [Hacker News for macOS](https://github.com/IronsideXXVI/Hacker-News) by [Dylan Ironside](https://github.com/IronsideXXVI)
 - [HN Reader](https://github.com/haojiang99/hacker_news_reader) by [coolwulf](https://news.ycombinator.com/user?id=coolwulf)
 - [HN Station](https://github.com/rajeshkumarblr/hn_station) by [rajeshkumarblr](https://github.com/rajeshkumarblr)
-- [HNClient](https://florian.github.io/HNClient) by [Florian Hartmann](https://github.com/florian)
 - [HNReaderApp](https://github.com/mattrighetti/HNReaderApp) by [Mattia Righetti](https://github.com/mattrighetti)
 
 ## Discovery and Analysis
@@ -55,6 +54,7 @@
 - [Hacker News Trends](https://hackernewstrends.com/) by [ytkimirti](https://news.ycombinator.com/user?id=ytkimirti)
 - [HackerFriction](https://hackerfriction.org/) by [capex](https://news.ycombinator.com/user?id=capex)
 - [HackerNewsRemovals](https://github.com/vitoplantamura/HackerNewsRemovals) by [Vito Plantamura](https://github.com/vitoplantamura)
+- [Hindsight](https://abixb.github.io/hindsight/) by [Abi](https://github.com/abixb)
 - [HN Analytics](https://hackernews-analytics.jerrysniffs.online/) by [freakynit](https://github.com/freakynit)
 - [HN Atlas](https://hn-atlas.bensontech.dev/) by [informal007](https://news.ycombinator.com/user?id=informal007)
 - [HN DOCS](https://hndocs.org/) by [lusob](https://news.ycombinator.com/user?id=lusob)
@@ -82,6 +82,7 @@
 
 - [Ember](https://github.com/DatanoiseTV/ember-hackernews) by [Sylwester](https://github.com/DatanoiseTV)
 - [Glider](https://f-droid.org/packages/nl.viter.glider/) by [Mosc](https://github.com/Mosc)
+- [HACK](https://apps.apple.com/us/app/hacker-news-hn-reader-hack/id1464477788) by [Pranoy Chowdhury](https://apps.apple.com/us/developer/pranoy-chowdhury/id952263202)
 - [Hacker News by Emerge](https://github.com/EmergeTools/hackernews) by [Emerge Tools team](https://github.com/EmergeTools)
 - [HackerFlow](https://hackerflow.app/) by [alefalfa](https://news.ycombinator.com/user?id=alefalfa)
 - [HackerNewsWatch](https://github.com/wieslawsoltes/HackerNewsWatch) by [Wiesław Šoltés](https://github.com/wieslawsoltes)
@@ -108,6 +109,7 @@
 - [hacker.living](https://hacker.living/) by [grandimam](https://news.ycombinator.com/user?id=grandimam)
 - [HackerBlogs](https://hackerblogs.app/) by [Ian Hsiao](https://www.ianhsiao.me/)
 - [HackerBooks](https://hackerbooks.org/) by [roansh](https://news.ycombinator.com/user?id=roansh)
+- [HackerBuys](https://hn.shellbear.me/) by [shellbear](https://github.com/shellbear)
 - [HackerCast](https://hackercast.org/) by [rjcrystal](https://news.ycombinator.com/user?id=rjcrystal)
 - [HackerGames](https://architrixs.github.io/HackerGames/) by [Architrixs](https://github.com/Architrixs)
 - [HackerGit](https://hackergit.org/) by [Murtaza Yusuf](https://github.com/murtazayusuf)
