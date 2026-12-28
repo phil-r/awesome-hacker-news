@@ -172,6 +172,7 @@
 - [How Hacker News looked when you joined](http://bemmu.github.io/hncakeday/) by [Bemmu Sepponen](https://github.com/bemmu)
 - [Meet.hn](https://meet.hn/) by [Boris Ghidaglia](https://github.com/borisghidaglia)
 - [My HN (MHN)](https://myhn.dev/) by [Stiven](https://stiven.me)
+- [BetterHacker](https://labs.anaskhan.me/betterhacker/) by [Anas Khan](https://github.com/anxkhn) - Hacker News frontend with live website previews, 500-story infinite scrolling, browser-free PDF previews, and blocker fallback cards.
 - [Official Website](https://news.ycombinator.com)
 - [Qiaomu HN Reader](https://hn.qiaomu.ai/) by [Qiaomu](https://github.com/joeseesun)
 - [Random Hacker News](https://randomhackernews.com) by [Nick](https://nickipedia.dev/)
