@@ -151,6 +151,7 @@
 ## Web
 
 - [Better HN](https://bhn.pajecawav.dev) by [pajecawav](https://github.com/pajecawav)
+- [BetterHacker](https://labs.anaskhan.me/betterhacker/) by [Anas Khan](https://github.com/anxkhn)
 - [Brutalist Hacker News](https://brutalisthackernews.com) by [W. Kyle Graves](https://github.com/wkyleg)
 - [Cylinder HN](https://cylinder.doforce.dpdns.org/) by [lemonwandering](https://news.ycombinator.com/user?id=lemonwandering)
 - [Full Hacker News](http://www.fullhn.com/) by [Maurice Svay](https://github.com/mauricesvay)
