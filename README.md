@@ -173,7 +173,6 @@
 - [Meet.hn](https://meet.hn/) by [Boris Ghidaglia](https://github.com/borisghidaglia)
 - [My HN (MHN)](https://myhn.dev/) by [Stiven](https://stiven.me)
 - [Official Website](https://news.ycombinator.com)
-- [Qiaomu HN Reader](https://hn.qiaomu.ai/) by [Qiaomu](https://github.com/joeseesun)
 - [Random Hacker News](https://randomhackernews.com) by [Nick](https://nickipedia.dev/)
 - [React HN](http://insin.github.io/react-hn/) by [Jonny Buchanan](https://github.com/insin)
 - [serializer.io](https://serializer.io/) by [Charlie Egan](https://github.com/charlieegan3)
