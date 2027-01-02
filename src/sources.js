@@ -58,12 +58,6 @@ module.exports = {
           source: { type: 'github', url: 'https://github.com/leiDnedyA/hn-without-ai' }
         },
         {
-          name: 'Qiaomu HN Reader',
-          url: 'https://hn.qiaomu.ai/',
-          author: { name: 'Qiaomu', url: 'https://github.com/joeseesun' },
-          source: { type: 'github', url: 'https://github.com/joeseesun/qiaomu-hn-reader' }
-        },
-        {
           name: 'Hacker News Time',
           url: 'https://hackernewstime.com/',
           author: { name: 'MK2k', url: 'https://news.ycombinator.com/user?id=MK2k' }
@@ -919,6 +913,13 @@ module.exports = {
     {
       name: 'Web',
       items: [
+        {
+          name: 'Qiaomu HN Reader',
+          url: 'https://hn.qiaomu.ai/',
+          author: { name: 'Qiaomu', url: 'https://github.com/joeseesun' },
+          source: { type: 'github', url: 'https://github.com/joeseesun/qiaomu-hn-reader' },
+          reason: 'SSL handshake failure and HTTP 404 (checked January 2, 2027)'
+        },
         {
           name: 'HackerEverything',
           url: 'https://hackereverything.pages.dev/',
