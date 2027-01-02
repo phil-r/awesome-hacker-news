@@ -151,6 +151,7 @@
 ## Web
 
 - [Better HN](https://bhn.pajecawav.dev) by [pajecawav](https://github.com/pajecawav)
+- [BetterHacker](https://labs.anaskhan.me/betterhacker/) by [Anas Khan](https://github.com/anxkhn)
 - [Brutalist Hacker News](https://brutalisthackernews.com) by [W. Kyle Graves](https://github.com/wkyleg)
 - [Cylinder HN](https://cylinder.doforce.dpdns.org/) by [lemonwandering](https://news.ycombinator.com/user?id=lemonwandering)
 - [Full Hacker News](http://www.fullhn.com/) by [Maurice Svay](https://github.com/mauricesvay)
@@ -172,7 +173,6 @@
 - [How Hacker News looked when you joined](http://bemmu.github.io/hncakeday/) by [Bemmu Sepponen](https://github.com/bemmu)
 - [Meet.hn](https://meet.hn/) by [Boris Ghidaglia](https://github.com/borisghidaglia)
 - [My HN (MHN)](https://myhn.dev/) by [Stiven](https://stiven.me)
-- [BetterHacker](https://labs.anaskhan.me/betterhacker/) by [Anas Khan](https://github.com/anxkhn) - Hacker News frontend with live website previews, 500-story infinite scrolling, browser-free PDF previews, and blocker fallback cards.
 - [Official Website](https://news.ycombinator.com)
 - [Random Hacker News](https://randomhackernews.com) by [Nick](https://nickipedia.dev/)
 - [React HN](http://insin.github.io/react-hn/) by [Jonny Buchanan](https://github.com/insin)

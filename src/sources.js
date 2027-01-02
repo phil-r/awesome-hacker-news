@@ -4,6 +4,12 @@ module.exports = {
       name: 'Web',
       items: [
         {
+          name: 'BetterHacker',
+          url: 'https://labs.anaskhan.me/betterhacker/',
+          author: { name: 'Anas Khan', url: 'https://github.com/anxkhn' },
+          source: { type: 'github', url: 'https://github.com/anxkhn/betterhacker' }
+        },
+        {
           name: 'Meet.hn',
           url: 'https://meet.hn/',
           author: { name: 'Boris Ghidaglia', url: 'https://github.com/borisghidaglia' },
